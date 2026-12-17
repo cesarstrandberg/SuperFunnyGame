@@ -5,11 +5,11 @@
 ![Unity](https://img.shields.io/badge/Unity-6.3-000000?logo=unity&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-Windows-0078D6)
-![itch.io](https://img.shields.io/badge/itch.io-play-FA5C5C?logo=itchdotio&logoColor=white)
+[![itch.io](https://img.shields.io/badge/itch.io-play-FA5C5C?logo=itchdotio&logoColor=white)](https://cesarstrandberg.itch.io/nightmare-on-west-81st-street)
 
 <!-- ![Gameplay](docs/gameplay.gif) -->
 
-▶ **Play it on itch.io**
+▶ **[Play it on itch.io](https://cesarstrandberg.itch.io/nightmare-on-west-81st-street)**
 
 ## 📖 Table of Contents
 
@@ -70,7 +70,7 @@ Timing these so that every hit feels heavy was the most polished part of the pro
 
 ### Play the build
 
-1. Download `NightmareOnWest81stStreet.zip` from itch.io.
+1. Download `NightmareOnWest81stStreet.zip` from [itch.io](https://cesarstrandberg.itch.io/nightmare-on-west-81st-street).
 2. Extract it to a new folder.
 3. Run `SuperFunnyGame.exe`.
 
